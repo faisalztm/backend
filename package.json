@@ -1,5 +1,15 @@
 {
+  "name": "facebook-reels-ai-backend",
+  "version": "1.0.0",
+  "description": "External I2V Adapter for Facebook Reels AI Factory",
+  "type": "module",
   "scripts": {
     "start": "node server.js"
+  },
+  "dependencies": {
+    "@fal-ai/client": "^1.6.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
   }
 }
